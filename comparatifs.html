@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparer : le comparatif et le superlatif — exercices avec correction</title>
+<style>
+  :root{
+    --bg:#f5f6f9; --panel:#ffffff; --ink:#15181e; --muted:#5e6472; --line:#d8dce4;
+    --navy:#1F3864; --navy2:#2E5395; --soft:#EFF4FB;
+    --ok:#2e7d32; --okbg:#e3f3e4; --no:#c0392b; --nobg:#f9e1de;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#13161b; --panel:#1b1f26; --ink:#ecedf1; --muted:#a2aab9; --line:#2b3039;
+      --navy:#a3b8dc; --navy2:#90a8d2; --soft:#222a38;
+      --ok:#7fd183; --okbg:#1f3a22; --no:#ef8278; --nobg:#4a2824;
+    }
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;
+    padding:16px 12px 56px;padding-top:max(16px,env(safe-area-inset-top))}
+  .wrap{max-width:760px;margin:0 auto}
+  a.back{display:inline-block;margin-bottom:8px;color:var(--navy2);font-size:.95rem}
+  h1{font-size:1.4rem;color:var(--navy);margin:0 0 4px}
+  .sub{margin:0 0 14px;color:var(--muted);font-style:italic}
+  .how{background:var(--soft);border-left:5px solid var(--navy2);border-radius:8px;padding:10px 14px;margin-bottom:6px;font-size:.96rem}
+  .how b{color:var(--navy)}
+  h2{font-size:1.15rem;color:var(--navy2);margin:30px 0 4px;border-bottom:1px solid var(--line);padding-bottom:5px}
+  .instr{margin:0 0 12px;color:var(--muted);font-style:italic;font-size:.94rem}
+  table.data{width:100%;border-collapse:collapse;margin:0 0 14px;background:var(--panel);font-size:.95rem}
+  table.data th,table.data td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+  table.data th{background:var(--soft);color:var(--navy)}
+  .wrapx{overflow-x:auto}
+  .item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+  .item.good{border-color:var(--ok)}
+  .item.bad{border-color:var(--no)}
+  .q{line-height:2.1}
+  .num{font-weight:bold;color:var(--navy);margin-right:4px}
+  .hint{color:var(--muted);font-style:italic}
+  input.t,select.t{font-family:inherit;font-size:1.02rem;min-height:40px;padding:3px 8px;border-radius:8px;border:1px solid var(--navy2);background:var(--panel);color:var(--ink);max-width:100%}
+  input.t{width:12em}
+  input.t.good,select.t.good{border-color:var(--ok);background:var(--okbg)}
+  input.t.bad,select.t.bad{border-color:var(--no);background:var(--nobg)}
+  .mark{font-weight:bold;margin-left:6px}
+  .mark.good{color:var(--ok)} .mark.bad{color:var(--no)}
+  .ans{margin:6px 0 0;color:var(--ok);font-weight:bold}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 4px}
+  button{font-family:inherit;font-size:1rem}
+  button.act{min-height:44px;padding:8px 18px;border-radius:10px;border:0;background:var(--navy2);color:#fff;cursor:pointer}
+  button.sec{min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--navy2);background:transparent;color:var(--navy2);cursor:pointer}
+  .res{font-weight:bold;color:var(--navy)}
+  .total{margin-top:30px;background:var(--soft);border-radius:12px;padding:14px 16px;text-align:center;font-size:1.05rem}
+  .total b{color:var(--navy);font-size:1.25rem}
+  footer{margin-top:26px;text-align:center;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Retour aux exercices</a>
+  <h1>Comparer : le comparatif et le superlatif</h1>
+  <p class="sub">Séance 9 · comparer des villes et des candidats</p>
+  <div class="how">
+    Écrivez la réponse dans la case ou choisissez dans la liste, puis cliquez sur <b>« Vérifier »</b>.
+    Après deux erreurs sur la même phrase, la bonne réponse s'affiche. <b>« Voir les réponses »</b> montre tout,
+    <b>« Recommencer »</b> efface vos réponses. Attention à l'<b>accord</b> de l'adjectif !
+  </div>
+
+  <h2>Exercice 1 · Saint-Martin ou Villeneuve ?</h2>
+  <p class="instr">Regardez le tableau et complétez avec plus… que, moins… que ou aussi… que. Les deux villes sont inventées.</p>
+  <div class="wrapx"><table class="data">
+    <tr><th></th><th>Saint-Martin</th><th>Villeneuve</th></tr>
+    <tr><td>Habitants</td><td>4 000</td><td>40 000</td></tr>
+    <tr><td>Âge du maire</td><td>29 ans (une femme)</td><td>58 ans (un homme)</td></tr>
+    <tr><td>Parcs</td><td>3</td><td>3</td></tr>
+    <tr><td>Prix d'un café</td><td>2 €</td><td>3 €</td></tr>
+    <tr><td>Lignes de bus</td><td>1</td><td>6</td></tr>
+  </table></div>
+  <div id="ex1"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex1">Vérifier</button>
+    <button class="sec" type="button" data-show="ex1" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex1">Recommencer</button>
+    <span class="res" id="res-ex1"></span>
+  </div>
+
+  <h2>Exercice 2 · meilleur, mieux ou pire ?</h2>
+  <p class="instr">Choisissez la bonne forme. Attention : meilleur s'accorde, mieux ne change pas.</p>
+  <div id="ex2"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex2">Vérifier</button>
+    <button class="sec" type="button" data-show="ex2" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex2">Recommencer</button>
+    <span class="res" id="res-ex2"></span>
+  </div>
+
+  <h2>Exercice 3 · Les trois candidats</h2>
+  <p class="instr">Regardez les programmes et écrivez le superlatif (le / la plus…, le / la moins…). Candidats inventés.</p>
+  <div class="wrapx"><table class="data">
+    <tr><th></th><th>Léa Martin</th><th>Paul Lefèvre</th><th>Sophie Bernard</th></tr>
+    <tr><td>Âge</td><td>29 ans</td><td>58 ans</td><td>45 ans</td></tr>
+    <tr><td>Expérience</td><td>aucune</td><td>maire depuis 12 ans</td><td>conseillère municipale depuis 6 ans</td></tr>
+    <tr><td>Impôts locaux</td><td>+ 2 %</td><td>0 %</td><td>+ 1 %</td></tr>
+    <tr><td>Promesses</td><td>une crèche · la mairie ouverte le samedi</td><td>100 places de parking · rénover l'église</td><td>une cantine bio · 500 arbres · un bus gratuit</td></tr>
+  </table></div>
+  <div id="ex3"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex3">Vérifier</button>
+    <button class="sec" type="button" data-show="ex3" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex3">Recommencer</button>
+    <span class="res" id="res-ex3"></span>
+  </div>
+
+  <h2>Exercice 4 · Adjectif ou adverbe ? (какой ? или как ?)</h2>
+  <p class="instr">Posez la question : какой ? → adjectif (meilleur, pire, plus petit, plus grand) ; как ? → adverbe (mieux, plus mal, moins, plus). Choisissez la bonne forme.</p>
+  <div id="ex4"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex4">Vérifier</button>
+    <button class="sec" type="button" data-show="ex4" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex4">Recommencer</button>
+    <span class="res" id="res-ex4"></span>
+  </div>
+
+  <div class="total" id="total" hidden></div>
+  <footer>Séance 9 — le comparatif et le superlatif des adjectifs</footer>
+</div>
+
+<script>
+(function(){
+  // Each item: text with ___ where the answer goes, hint in (), accepted answers (first one is shown as the key).
+  var EX = {
+    ex1: { type: 'text', items: [
+      { t: 'Villeneuve est ___ (grand) que Saint-Martin.', a: ['plus grande', 'plus grand'] },
+      { t: 'Saint-Martin est dix fois ___ (peuplé) que Villeneuve.', a: ['moins peuplée', 'moins peuplé'] },
+      { t: 'Le maire de Villeneuve est ___ (âgé) que la maire de Saint-Martin.', a: ['plus âgé'] },
+      { t: 'Les deux villes ont trois parcs : Saint-Martin est ___ (vert) que Villeneuve.', a: ['aussi verte', 'aussi vert'] },
+      { t: 'À Villeneuve, le café est ___ (cher) qu’à Saint-Martin.', a: ['plus cher'] },
+      { t: 'À Saint-Martin, les transports sont ___ (pratique) qu’à Villeneuve.', a: ['moins pratiques'] }
+    ]},
+    ex2: { type: 'select', options: ['meilleur', 'meilleure', 'meilleurs', 'meilleures', 'mieux', 'pire', 'pires'], items: [
+      { t: 'Avec 500 arbres et un bus gratuit, le programme de Sophie est ___ pour l’environnement que celui de Paul.', a: ['meilleur'] },
+      { t: 'Léa parle ___ que Paul aux réunions.', a: ['mieux'] },
+      { t: 'Les habitants sont contents : ces nouvelles idées sont ___ que les anciennes.', a: ['meilleures'] },
+      { t: 'Il y a plus de voitures : la pollution est ___ qu’avant.', a: ['pire'] },
+      { t: 'Ce candidat connaît ___ la commune que les autres.', a: ['mieux'] },
+      { t: 'Tout le monde est content : c’est la ___ solution pour le quartier.', a: ['meilleure'] }
+    ]},
+    ex3: { type: 'text', items: [
+      { t: 'Léa est ___ (jeune) candidate.', a: ['la plus jeune'] },
+      { t: 'Paul est ___ (âgé) des trois candidats.', a: ['le plus âgé'] },
+      { t: 'Paul est le candidat ___ (expérimenté).', a: ['le plus expérimenté'] },
+      { t: 'Le programme de Paul est ___ (cher) : 0 % d’impôts en plus.', a: ['le moins cher'] },
+      { t: 'Le programme de Léa est ___ (cher) : + 2 %.', a: ['le plus cher'] },
+      { t: 'Avec 500 arbres, le programme de Sophie est ___ (écologique).', a: ['le plus écologique'] }
+    ]},
+    ex4: { type: 'select', options: ['meilleur', 'meilleure', 'mieux', 'pire', 'plus mal', 'plus petit', 'plus petite', 'moins', 'plus grand', 'plus grande', 'plus'], items: [
+      { t: 'Elena a beaucoup travaillé : cette année, elle parle français ___ qu’avant.', a: ['mieux'] },
+      { t: 'On la comprend plus facilement : son accent est ___ qu’avant.', a: ['meilleur'] },
+      { t: 'Paul a joué ___ que Léa : il a perdu le match.', a: ['plus mal'] },
+      { t: 'Il a perdu tous ses matchs : cette année, son résultat est ___ que celui de l’année dernière.', a: ['pire'] },
+      { t: 'Notre appartement fait 40 m², le vôtre 60 m² : notre appartement est ___ que le vôtre.', a: ['plus petit'] },
+      { t: 'Cette année, je travaille ___ que l’année dernière : j’ai plus de temps libre.', a: ['moins'] },
+      { t: 'La nouvelle mairie a 40 bureaux, l’ancienne 20 : la nouvelle mairie est ___ que l’ancienne.', a: ['plus grande'] },
+      { t: 'Le maire commence à 7 h et finit à 22 h : il travaille ___ que tout le monde.', a: ['plus'] }
+    ]}
+  };
+
+  function norm(s){
+    return String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/\s+/g, ' ').trim().replace(/[.!]$/, '');
+  }
+  function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; }
+
+  var scores = {};
+  var state = {};
+
+  function render(key){
+    var def = EX[key], root = document.getElementById(key);
+    root.innerHTML = ''; state[key] = []; scores[key] = null;
+    document.getElementById('res-' + key).textContent = '';
+    document.querySelector('[data-show="' + key + '"]').hidden = true;
+    def.items.forEach(function(it, i){
+      var card = el('div', 'item'), q = el('div', 'q');
+      q.appendChild(el('span', 'num', (i + 1) + '.'));
+      var parts = it.t.split('___');
+      var after = parts[1] || '';
+      var m = after.match(/^ \(([^)]*)\)/);
+      q.appendChild(document.createTextNode(parts[0]));
+      var field;
+      if (def.type === 'select'){
+        field = el('select', 't');
+        field.appendChild(el('option', '', '— choisir —')).value = '';
+        def.options.forEach(function(o){ var op = el('option', '', o); op.value = o; field.appendChild(op); });
+      } else {
+        field = el('input', 't'); field.type = 'text';
+        field.setAttribute('autocomplete', 'off'); field.setAttribute('autocapitalize', 'off'); field.setAttribute('spellcheck', 'false');
+      }
+      field.setAttribute('aria-label', 'réponse ' + (i + 1));
+      q.appendChild(field);
+      if (m){ q.appendChild(document.createTextNode(' ')); q.appendChild(el('span', 'hint', '(' + m[1] + ')')); after = after.slice(m[0].length); }
+      q.appendChild(document.createTextNode(after));
+      var mark = el('span', 'mark'); q.appendChild(mark);
+      card.appendChild(q);
+      var ans = el('p', 'ans'); ans.hidden = true; card.appendChild(ans);
+      var rec = { it: it, card: card, field: field, mark: mark, ans: ans, fails: 0 };
+      field.addEventListener(def.type === 'select' ? 'change' : 'input', function(){
+        card.classList.remove('good', 'bad'); field.classList.remove('good', 'bad'); mark.textContent = '';
+      });
+      state[key].push(rec); root.appendChild(card);
+    });
+    updateTotal();
+  }
+
+  function check(key){
+    var pts = 0;
+    state[key].forEach(function(rec){
+      var v = norm(rec.field.value);
+      if (!v){ rec.card.classList.remove('good', 'bad'); rec.field.classList.remove('good', 'bad'); rec.mark.textContent = ''; return; }
+      var good = rec.it.a.some(function(x){ return norm(x) === v; });
+      rec.card.classList.remove('good', 'bad'); rec.card.classList.add(good ? 'good' : 'bad');
+      rec.field.classList.remove('good', 'bad'); rec.field.classList.add(good ? 'good' : 'bad');
+      rec.mark.textContent = good ? '✓' : '✗'; rec.mark.className = 'mark ' + (good ? 'good' : 'bad');
+      if (good) pts++;
+      else { rec.fails++; if (rec.fails >= 2){ rec.ans.textContent = '→ ' + rec.it.a[0]; rec.ans.hidden = false; } }
+    });
+    scores[key] = pts;
+    document.getElementById('res-' + key).textContent = 'Résultat : ' + pts + ' / ' + state[key].length;
+    document.querySelector('[data-show="' + key + '"]').hidden = false;
+    updateTotal();
+  }
+
+  function reveal(key){
+    state[key].forEach(function(rec){ rec.ans.textContent = '→ ' + rec.it.a[0]; rec.ans.hidden = false; });
+    document.querySelector('[data-show="' + key + '"]').hidden = true;
+  }
+
+  function updateTotal(){
+    var keys = Object.keys(EX), box = document.getElementById('total');
+    if (keys.some(function(k){ return scores[k] === null || scores[k] === undefined; })){ box.hidden = true; return; }
+    var s = 0, t = 0;
+    keys.forEach(function(k){ s += scores[k]; t += EX[k].items.length; });
+    var pct = Math.round(100 * s / t);
+    var msg = pct >= 90 ? 'Excellent !' : pct >= 70 ? 'Très bien. Regardez les erreurs et recommencez.' :
+              pct >= 50 ? 'Bien. Relisez les règles de la fiche, puis recommencez.' : 'Courage ! Relisez les règles, puis recommencez.';
+    box.hidden = false; box.innerHTML = '';
+    box.appendChild(document.createTextNode('Résultat total : '));
+    box.appendChild(el('b', '', s + ' / ' + t));
+    box.appendChild(document.createTextNode(' — ' + msg));
+  }
+
+  Object.keys(EX).forEach(function(key){
+    render(key);
+    document.querySelector('[data-check="' + key + '"]').addEventListener('click', function(){ check(key); });
+    document.querySelector('[data-show="' + key + '"]').addEventListener('click', function(){ if (scores[key] === null) check(key); reveal(key); });
+    document.querySelector('[data-reset="' + key + '"]').addEventListener('click', function(){ render(key); });
+  });
+})();
+</script>
+</body>
+</html>
