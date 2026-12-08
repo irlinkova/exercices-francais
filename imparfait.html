@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'imparfait — exercices avec correction</title>
+<style>
+  :root{
+    --bg:#f5f6f9; --panel:#ffffff; --ink:#15181e; --muted:#5e6472; --line:#d8dce4;
+    --navy:#1F3864; --navy2:#2E5395; --soft:#EFF4FB;
+    --ok:#2e7d32; --okbg:#e3f3e4; --no:#c0392b; --nobg:#f9e1de;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#13161b; --panel:#1b1f26; --ink:#ecedf1; --muted:#a2aab9; --line:#2b3039;
+      --navy:#a3b8dc; --navy2:#90a8d2; --soft:#222a38;
+      --ok:#7fd183; --okbg:#1f3a22; --no:#ef8278; --nobg:#4a2824;
+    }
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;
+    padding:16px 12px 56px;padding-top:max(16px,env(safe-area-inset-top))}
+  .wrap{max-width:760px;margin:0 auto}
+  a.back{display:inline-block;margin-bottom:8px;color:var(--navy2);font-size:.95rem}
+  h1{font-size:1.4rem;color:var(--navy);margin:0 0 4px}
+  .sub{margin:0 0 14px;color:var(--muted);font-style:italic}
+  .how{background:var(--soft);border-left:5px solid var(--navy2);border-radius:8px;padding:10px 14px;margin-bottom:6px;font-size:.96rem}
+  .how b{color:var(--navy)}
+  h2{font-size:1.15rem;color:var(--navy2);margin:30px 0 4px;border-bottom:1px solid var(--line);padding-bottom:5px}
+  .instr{margin:0 0 12px;color:var(--muted);font-style:italic;font-size:.94rem}
+  table.data{width:100%;border-collapse:collapse;margin:0 0 14px;background:var(--panel);font-size:.95rem}
+  table.data th,table.data td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+  table.data th{background:var(--soft);color:var(--navy)}
+  .wrapx{overflow-x:auto}
+  .item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+  .item.good{border-color:var(--ok)}
+  .item.bad{border-color:var(--no)}
+  .q{line-height:2.1}
+  .num{font-weight:bold;color:var(--navy);margin-right:4px}
+  .hint{color:var(--muted);font-style:italic}
+  input.t,select.t{font-family:inherit;font-size:1.02rem;min-height:40px;padding:3px 8px;border-radius:8px;border:1px solid var(--navy2);background:var(--panel);color:var(--ink);max-width:100%}
+  input.t{width:12em}
+  input.t.good,select.t.good{border-color:var(--ok);background:var(--okbg)}
+  input.t.bad,select.t.bad{border-color:var(--no);background:var(--nobg)}
+  .mark{font-weight:bold;margin-left:6px}
+  .mark.good{color:var(--ok)} .mark.bad{color:var(--no)}
+  .ans{margin:6px 0 0;color:var(--ok);font-weight:bold}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 4px}
+  button{font-family:inherit;font-size:1rem}
+  button.act{min-height:44px;padding:8px 18px;border-radius:10px;border:0;background:var(--navy2);color:#fff;cursor:pointer}
+  button.sec{min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--navy2);background:transparent;color:var(--navy2);cursor:pointer}
+  .res{font-weight:bold;color:var(--navy)}
+  .total{margin-top:30px;background:var(--soft);border-radius:12px;padding:14px 16px;text-align:center;font-size:1.05rem}
+  .total b{color:var(--navy);font-size:1.25rem}
+  footer{margin-top:26px;text-align:center;color:var(--muted);font-size:.8rem}
+  .story .q{line-height:2.6;text-indent:1.2em}
+  .story sup.num{font-size:.75em;margin:0 2px 0 4px}
+  .ans.inl{margin:0 4px;font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Retour aux exercices</a>
+  <h1>L'imparfait : souvenirs de fêtes</h1>
+  <p class="sub">Séance 10 · Noël et le Nouvel An · l'imparfait et le passé composé</p>
+  <div class="how">
+    Choisissez dans la liste ou écrivez la réponse, puis cliquez sur <b>« Vérifier »</b>.
+    Après deux erreurs sur la même phrase, la bonne réponse s'affiche. <b>« Voir les réponses »</b> montre tout,
+    <b>« Recommencer »</b> efface vos réponses.<br>
+    <b>Rappel :</b> l'<b>imparfait</b> = le décor, l'habitude, une action en cours (<i>il neigeait, chaque année nous
+    allions…</i>) ; le <b>passé composé</b> = un événement, une seule fois (<i>un jour, tout à coup, il a sonné</i>).
+  </div>
+
+  <h2>Exercice 1 · Les formes de l'imparfait</h2>
+  <p class="instr">Écrivez le verbe à l'imparfait, par exemple : décorions.</p>
+  <div id="ex1"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex1">Vérifier</button>
+    <button class="sec" type="button" data-show="ex1" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex1">Recommencer</button>
+    <span class="res" id="res-ex1"></span>
+  </div>
+
+  <h2>Exercice 2 · Un Nouvel An à Paris</h2>
+  <p class="instr">Lisez l'histoire. Imparfait ou passé composé ? Choisissez la bonne forme.</p>
+  <div id="ex2"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex2">Vérifier</button>
+    <button class="sec" type="button" data-show="ex2" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex2">Recommencer</button>
+    <span class="res" id="res-ex2"></span>
+  </div>
+
+  <h2>Exercice 3 · Quand ou pendant que ?</h2>
+  <p class="instr">Choisissez le bon mot. Rappel : <b>quand</b> + l'action qui interrompt (passé composé) ; <b>pendant que / tandis que</b> + deux actions en même temps (imparfait).</p>
+  <div id="ex3"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex3">Vérifier</button>
+    <button class="sec" type="button" data-show="ex3" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex3">Recommencer</button>
+    <span class="res" id="res-ex3"></span>
+  </div>
+
+  <h2>Exercice 4 · Souvenirs</h2>
+  <p class="instr">Écrivez le verbe à l'imparfait ou au passé composé, par exemple : a sonné.</p>
+  <div id="ex4"></div>
+  <div class="bar">
+    <button class="act" type="button" data-check="ex4">Vérifier</button>
+    <button class="sec" type="button" data-show="ex4" hidden>Voir les réponses</button>
+    <button class="sec" type="button" data-reset="ex4">Recommencer</button>
+    <span class="res" id="res-ex4"></span>
+  </div>
+
+  <div class="total" id="total" hidden></div>
+  <footer>Séance 10 — l'imparfait et le passé composé</footer>
+</div>
+<script>
+(function(){
+  // Each item: text with ___ where the answer goes, hint in (), accepted answers (first one is shown as the key).
+    var EX = {
+    ex1: { type: 'text', items: [
+      { t: 'Autrefois, nous ___ (décorer) le sapin ensemble.', a: ['décorions'] },
+      { t: 'Quand j’étais jeune, je ___ (jouer) au tennis tous les samedis.', a: ['jouais'] },
+      { t: 'Le 24 décembre, je ___ (manger) toujours trop de chocolat.', a: ['mangeais'] },
+      { t: 'Avant, nous ___ (faire) nos courses au marché.', a: ['faisions'] },
+      { t: 'Les enfants ___ (attendre) le Père Noël devant la cheminée.', a: ['attendaient'] },
+      { t: 'Mon grand-père ___ (aller) au musée tous les dimanches.', a: ['allait'] },
+      { t: 'Il ___ (neiger) tous les ans à Noël.', a: ['neigeait'] },
+      { t: 'Ma mère ___ (porter) toujours des chaussures à talons.', a: ['portait'] },
+      { t: 'Ma grand-mère ___ (préparer) un festin pour le réveillon.', a: ['préparait'] },
+      { t: 'Vous ___ (être) contents de votre ancien maire ?', a: ['étiez'] },
+      { t: 'On ___ (boire) du thé près du poêle.', a: ['buvait'] },
+      { t: 'Au bureau, nous ___ (commencer) le travail à huit heures.', a: ['commencions'] }
+    ]},
+    ex2: { type: 'select', inline: true, items: [
+      { t: 'D’habitude, nous ___ le Nouvel An en famille, à Moscou.', o: ['passions', 'avons passé'], a: ['passions'] },
+      { t: 'Mais en 2015, nous ___ à Paris.', o: ['allions', 'sommes allés'], a: ['sommes allés'] },
+      { t: 'Ce soir-là, il ___ doux et les rues étaient pleines de lumières.', o: ['faisait', 'a fait'], a: ['faisait'] },
+      { t: 'Nous ___ sur les Champs-Élysées à onze heures du soir.', o: ['arrivions', 'sommes arrivés'], a: ['sommes arrivés'] },
+      { t: 'Il y ___ beaucoup de monde sur l’avenue.', o: ['avait', 'a eu'], a: ['avait'] },
+      { t: 'Tout à coup, mon fils ___ dans la foule.', o: ['disparaissait', 'a disparu'], a: ['a disparu'] },
+      { t: 'J’étais terrifiée : je ne ___ pas quoi faire !', o: ['savais', 'ai su'], a: ['savais'] },
+      { t: 'Pendant que nous le ___ partout, le feu d’artifice a commencé.', o: ['cherchions', 'avons cherché'], a: ['cherchions'] },
+      { t: 'Finalement, un policier l’___ près du métro.', o: ['trouvait', 'a trouvé'], a: ['a trouvé'] },
+      { t: 'Quand nous sommes arrivés, il ___ des photos de la tour Eiffel, très content !', o: ['prenait', 'a pris'], a: ['prenait'] },
+      { t: 'Le 2 janvier, nous ___ à Moscou, fatigués mais heureux.', o: ['rentrions', 'sommes rentrés'], a: ['sommes rentrés'] }
+    ]},
+    ex3: { type: 'select', items: [
+      { t: 'Le maire parlait ___ un téléphone a sonné dans la salle.', o: ['quand', 'pendant que / tandis que'], a: ['quand'] },
+      { t: '___ nous visitions le musée, il a commencé à pleuvoir.', o: ['Quand', 'Pendant que / Tandis que'], a: ['Pendant que / Tandis que'] },
+      { t: 'Je faisais mes courses ___ j’ai rencontré mon ancien professeur.', o: ['quand', 'pendant que / tandis que'], a: ['quand'] },
+      { t: '___ le joueur servait, le public restait silencieux.', o: ['Quand', 'Pendant que / Tandis que'], a: ['Pendant que / Tandis que'] },
+      { t: 'Ma sœur essayait une robe ___ la vendeuse a ouvert le rideau !', o: ['quand', 'pendant que / tandis que'], a: ['quand'] },
+      { t: 'Je lisais un roman ___ mon mari faisait la cuisine.', o: ['quand', 'pendant que / tandis que'], a: ['pendant que / tandis que'] }
+    ]},
+    ex4: { type: 'text', items: [
+      { t: 'Je dormais encore quand mon réveil ___ (sonner).', a: ['a sonné'] },
+      { t: 'Pendant que je ___ (lire) un livre de philosophie, mon mari dormait.', a: ['lisais'] },
+      { t: 'Quand j’étais petite, je ___ (croire) que le bonheur, c’était l’argent.', a: ['croyais'] },
+      { t: 'Un jour, le jeune peintre ___ (vendre) tous ses tableaux.', a: ['a vendu'] },
+      { t: 'Chaque samedi, toute la famille ___ (aller) au marché.', a: ['allait'] },
+      { t: 'En 1926, Suzanne Lenglen ___ (jouer) « le match du siècle ».', a: ['a joué'] }
+    ]}
+  };
+
+  function norm(s){
+    return String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/\s+/g, ' ').trim().replace(/[.!]$/, '');
+  }
+  function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; }
+
+  var scores = {};
+  var state = {};
+
+  function render(key){
+    var def = EX[key], root = document.getElementById(key);
+    root.innerHTML = ''; state[key] = []; scores[key] = null;
+    document.getElementById('res-' + key).textContent = '';
+    document.querySelector('[data-show="' + key + '"]').hidden = true;
+    var story = null;
+    if (def.inline){ story = el('div', 'item story'); var sp = el('div', 'q'); story.appendChild(sp); root.appendChild(story); }
+    def.items.forEach(function(it, i){
+      var card = def.inline ? el('span') : el('div', 'item'), q = def.inline ? story.firstChild : el('div', 'q');
+      if (def.inline){ q.appendChild(el('sup', 'num', String(i + 1))); } else { q.appendChild(el('span', 'num', (i + 1) + '.')); }
+      var parts = it.t.split('___');
+      var after = parts[1] || '';
+      var m = after.match(/^ \(([^)]*)\)/);
+      q.appendChild(document.createTextNode(parts[0]));
+      var field;
+      if (def.type === 'select'){
+        field = el('select', 't');
+        field.appendChild(el('option', '', '— choisir —')).value = '';
+        (it.o || def.options).forEach(function(o){ var op = el('option', '', o); op.value = o; field.appendChild(op); });
+      } else {
+        field = el('input', 't'); field.type = 'text';
+        field.setAttribute('autocomplete', 'off'); field.setAttribute('autocapitalize', 'off'); field.setAttribute('spellcheck', 'false');
+      }
+      field.setAttribute('aria-label', 'réponse ' + (i + 1));
+      q.appendChild(field);
+      if (m){ q.appendChild(document.createTextNode(' ')); q.appendChild(el('span', 'hint', '(' + m[1] + ')')); after = after.slice(m[0].length); }
+      q.appendChild(document.createTextNode(after));
+      var mark = el('span', 'mark'); q.appendChild(mark);
+      var ans;
+      if (def.inline){ ans = el('span', 'ans inl'); ans.hidden = true; q.appendChild(ans); q.appendChild(document.createTextNode(' ')); }
+      else { card.appendChild(q); ans = el('p', 'ans'); ans.hidden = true; card.appendChild(ans); }
+      var rec = { it: it, card: card, field: field, mark: mark, ans: ans, fails: 0 };
+      field.addEventListener(def.type === 'select' ? 'change' : 'input', function(){
+        card.classList.remove('good', 'bad'); field.classList.remove('good', 'bad'); mark.textContent = '';
+      });
+      state[key].push(rec); if (!def.inline) root.appendChild(card);
+    });
+    updateTotal();
+  }
+
+  function check(key){
+    var pts = 0;
+    state[key].forEach(function(rec){
+      var v = norm(rec.field.value);
+      if (!v){ rec.card.classList.remove('good', 'bad'); rec.field.classList.remove('good', 'bad'); rec.mark.textContent = ''; return; }
+      var good = rec.it.a.some(function(x){ return norm(x) === v; });
+      rec.card.classList.remove('good', 'bad'); rec.card.classList.add(good ? 'good' : 'bad');
+      rec.field.classList.remove('good', 'bad'); rec.field.classList.add(good ? 'good' : 'bad');
+      rec.mark.textContent = good ? '✓' : '✗'; rec.mark.className = 'mark ' + (good ? 'good' : 'bad');
+      if (good) pts++;
+      else { rec.fails++; if (rec.fails >= 2){ rec.ans.textContent = '→ ' + rec.it.a[0]; rec.ans.hidden = false; } }
+    });
+    scores[key] = pts;
+    document.getElementById('res-' + key).textContent = 'Résultat : ' + pts + ' / ' + state[key].length;
+    document.querySelector('[data-show="' + key + '"]').hidden = false;
+    updateTotal();
+  }
+
+  function reveal(key){
+    state[key].forEach(function(rec){ rec.ans.textContent = '→ ' + rec.it.a[0]; rec.ans.hidden = false; });
+    document.querySelector('[data-show="' + key + '"]').hidden = true;
+  }
+
+  function updateTotal(){
+    var keys = Object.keys(EX), box = document.getElementById('total');
+    if (keys.some(function(k){ return scores[k] === null || scores[k] === undefined; })){ box.hidden = true; return; }
+    var s = 0, t = 0;
+    keys.forEach(function(k){ s += scores[k]; t += EX[k].items.length; });
+    var pct = Math.round(100 * s / t);
+    var msg = pct >= 90 ? 'Excellent !' : pct >= 70 ? 'Très bien. Regardez les erreurs et recommencez.' :
+              pct >= 50 ? 'Bien. Relisez les règles de la fiche, puis recommencez.' : 'Courage ! Relisez les règles, puis recommencez.';
+    box.hidden = false; box.innerHTML = '';
+    box.appendChild(document.createTextNode('Résultat total : '));
+    box.appendChild(el('b', '', s + ' / ' + t));
+    box.appendChild(document.createTextNode(' — ' + msg));
+  }
+
+  Object.keys(EX).forEach(function(key){
+    render(key);
+    document.querySelector('[data-check="' + key + '"]').addEventListener('click', function(){ check(key); });
+    document.querySelector('[data-show="' + key + '"]').addEventListener('click', function(){ if (scores[key] === null) check(key); reveal(key); });
+    document.querySelector('[data-reset="' + key + '"]').addEventListener('click', function(){ render(key); });
+  });
+})();
+</script>
+</body>
+</html>
